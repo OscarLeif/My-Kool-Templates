@@ -1,0 +1,24 @@
+{
+  "id": 6,
+  "parentId": 5,
+  "settings": {
+    "name": "<\\Default/>",
+    "isVisible": false
+  },
+  "components": [
+    {
+      "data": {
+        "type": "de.fabmax.kool.editor.data.MaterialComponentData",
+        "name": "<\\Default/>",
+        "shaderData": {
+          "type": "de.fabmax.kool.editor.data.PbrShaderData"
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "de.fabmax.kool.editor.data.TransformComponentData"
+      }
+    }
+  ]
+}

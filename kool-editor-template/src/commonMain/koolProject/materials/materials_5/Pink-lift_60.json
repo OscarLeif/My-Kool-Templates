@@ -1,0 +1,34 @@
+{
+  "id": 60,
+  "parentId": 5,
+  "settings": {
+    "name": "Pink lift"
+  },
+  "order": 13,
+  "components": [
+    {
+      "data": {
+        "type": "de.fabmax.kool.editor.data.MaterialComponentData",
+        "name": "Pink lift",
+        "shaderData": {
+          "type": "de.fabmax.kool.editor.data.PbrShaderData",
+          "baseColor": {
+            "type": "de.fabmax.kool.editor.data.ConstColorAttribute",
+            "color": {
+              "r": 0.83615947,
+              "g": 0.3046157,
+              "b": 0.63080025,
+              "a": 1.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "type": "de.fabmax.kool.editor.data.TransformComponentData"
+      },
+      "displayOrder": 0
+    }
+  ]
+}
